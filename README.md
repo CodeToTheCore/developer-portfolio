@@ -1,3 +1,5 @@
+![developer-portfolio banner](docs/banner.png)
+
 # Cornell Robertson: Developer Portfolio
 
 My path from Pursuit fellow to software developer, shown as a timeline of every project from September 2023 to today.
